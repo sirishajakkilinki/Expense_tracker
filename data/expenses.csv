@@ -1,0 +1,16 @@
+expense_id,expense_date,category,description,amount,payment_method
+E001,2026-01-03,Food,Groceries,1200,UPI
+E002,2026-01-05,Transport,Bus,450,UPI
+E003,2026-01-10,Education,Course,1800,Card
+E004,2026-01-12,Food,Restaurant,900,UPI
+E005,2026-01-18,Utilities,Internet,799,Card
+E006,2026-02-02,Food,Groceries,1350,UPI
+E007,2026-02-06,Transport,Taxi,650,UPI
+E008,2026-02-11,Education,Books,1100,Cash
+E009,2026-02-15,Entertainment,Movie,500,Card
+E010,2026-02-22,Utilities,Mobile,399,UPI
+E011,2026-03-04,Food,Restaurant,1250,UPI
+E012,2026-03-09,Transport,Bus,500,Cash
+E013,2026-03-16,Education,Course,2200,Card
+E014,2026-03-21,Entertainment,Streaming,299,UPI
+E015,2026-03-28,Utilities,Electricity,1450,UPI
